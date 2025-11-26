@@ -1,0 +1,36 @@
+header, footer{
+    display: flex;
+    align-content: center;
+    max-width: 1890px;
+    justify-content: space-between;
+    margin-left: 5px;
+    font-size: 36px;
+}
+body{
+    width: 1905px;
+    
+}
+.body{
+    background-image: url(img/3grjyec10adpz6zr2jw1btocohgtz5lk\ 1\ \(1\).svg);
+    height: 1286px;
+    display: flex;
+}
+aside{
+    font-size: 200px;
+    margin-left: 50px;
+}
+header a{
+    color: black;
+    text-decoration: none;
+}
+header a:hover{
+    color: blueviolet;
+    text-decoration: underline;
+}
+footer{
+    border-top: 1px solid gainsboro;
+}
+main{
+    margin-top: 200px;
+    margin-left: 30px;
+}
